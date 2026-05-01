@@ -156,14 +156,14 @@ if (knownOpen.find(currentCoord) == knownOpen.end()) {
 
 ---
 
-## Final Implementation Decision
+# Final Implementation Decision
 
 - Agreed on Lucas’s implementation.
 - Doing Joel’s idea instead.
 
 ---
 
-## Extra Notes
+# Extra Notes
 
 - Joel proposes that we explore the whole maze instead.
 - We split the work up by phases, not by runs.
@@ -175,7 +175,7 @@ if (knownOpen.find(currentCoord) == knownOpen.end()) {
 
 ---
 
-## Deadlines
+# Deadlines
 
 ### Saturday by 3 PM
 
@@ -202,7 +202,7 @@ Final meeting in the same place for:
 
 ---
 
-## Note to Self
+# Note to Self
 
 Email Booth for the following libraries:
 
@@ -212,3 +212,9 @@ Email Booth for the following libraries:
 #include <queue>
 #include <set>
 ```
+
+# Extra Drawings and Images
+<img width="527" height="598" alt="image" src="https://github.com/user-attachments/assets/78a8304a-05bf-4fdc-bba3-17d78e86a04e" />
+
+<img width="497" height="237" alt="image" src="https://github.com/user-attachments/assets/1d91b2a3-4d39-4de0-b8f7-1f376973e41a" />
+
