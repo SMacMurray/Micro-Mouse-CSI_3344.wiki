@@ -52,3 +52,4 @@ To make sure we don't confuse when we start and when we found the end, we can al
 <img width="1123" height="392" alt="image" src="https://github.com/user-attachments/assets/45a696c5-cf9f-4308-a19f-e94e7e4017fc" />
 <img width="825" height="351" alt="image" src="https://github.com/user-attachments/assets/f0cf6f51-f63e-47b7-846e-01a83fb4d4dd" />
 
+[Meeting 2, ALG Group Proj.pdf](https://github.com/user-attachments/files/27288451/Meeting.2.ALG.Group.Proj.pdf)
